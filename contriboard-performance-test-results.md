@@ -7,11 +7,9 @@
   * Locust V1234
 
 
-# SUT 
+# Script
 
-Locust version:
-
-Script repository: 
+  * Script repository: 
 
 
 ### SUT/ Tested configuration
