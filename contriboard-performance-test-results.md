@@ -1,16 +1,20 @@
 #Performance tests
 
-# Locust test results
 
 
-# Version INFO
+# Tool Version
+
+  * Locust V1234
+
+
+# SUT 
 
 Locust version:
 
 Script repository: 
 
 
-### Tested product
+### SUT/ Tested configuration
 Name:
 
 API Version:
