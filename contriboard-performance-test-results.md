@@ -1,1 +1,73 @@
-KOPSAA TÄHÄN
+#Performance tests
+
+# Locust test results
+
+
+# Version INFO
+
+Locust version:
+
+Script repository: 
+
+
+### Tested product
+Name:
+
+API Version:
+
+Client Version:
+
+IO Version:
+
+Database name and version:
+
+# Enviroment specification
+_Wich servers, components etc are running and where? Local? Cloud?_
+
+
+# Test machine specification
+
+_Masters/Slaves? How many machines are penetrating tested enviroment?_
+
+# Test Specification
+
+Users simulated:
+
+Hatch rate:
+
+Requests/second:
+
+# Results
+
+Durability:
+
+Failures:
+
+Total requests:
+
+Max users without failures:
+
+
+
+Failures %:
+
+# Failures
+ 
+Last success request:
+
+First failed request:
+
+RPS @ moment of impact:
+
+Users @ moment of impact:
+
+
+## Notes
+
+_What happened?_
+
+
+
+
+
+
