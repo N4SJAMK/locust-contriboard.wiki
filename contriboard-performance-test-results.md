@@ -9,9 +9,24 @@
 
 ## Config 1
 
- Enviroment specification
+ ###Enviroment specification
+   * 2 Api's on different machines
 
+   * Client on its own machine
 
+   * IO on its own machine
+ 
+   * MongoDB on its own machine
+
+   * Redis on its own machine
+
+ Link to foreman wiki
+
+### Test specification
+
+ Link to test repository
+ 
+ Locust version
 
 
 
