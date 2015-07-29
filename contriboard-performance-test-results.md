@@ -21,6 +21,8 @@
 
    * Redis on its own machine
 
+[Link to foreman wiki](https://github.com/N4SJAMK/documentation/wiki/Building-up-testing-environment)
+
  
 **Machine type: Amazon t2.micro**
    
@@ -28,8 +30,6 @@
     
   * 1 GiB Memory
 
-
- [Link to foreman wiki](https://github.com/N4SJAMK/documentation/wiki/Building-up-testing-environment)
 
 ### Test specification
 
