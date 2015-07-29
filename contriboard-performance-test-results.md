@@ -1,6 +1,9 @@
 #Performance tests
 
 
+| a  b | c |
+|:--:|:--:|:--:|
+| 1 | 2 | 3 |
 
 # Tool Version
 
