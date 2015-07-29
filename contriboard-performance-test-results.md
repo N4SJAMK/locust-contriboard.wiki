@@ -9,7 +9,7 @@
 
 ## Config 1
 
- ###Enviroment specification
+ ### Environment specification
    * 2 Api's on different machines
 
    * Client on its own machine
