@@ -1,7 +1,7 @@
 #Performance tests
 
 
-| a | b | c |
+|  | b | c |
 |:--:|:--:|:--:|
 | 1 | 2 | 3 |
 
