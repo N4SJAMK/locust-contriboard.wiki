@@ -23,8 +23,9 @@
 
  Machine type: Amazon t2.micro
    
-    *1 vCPU
-    *1 GiB Memory
+  *1 vCPU
+    
+  *1 GiB Memory
 
 
  [Link to foreman wiki](https://github.com/N4SJAMK/documentation/wiki/Building-up-testing-environment)
