@@ -10,6 +10,7 @@
 ## Config 1
 
 ### Environment specification
+
    * 2 Api's on different machines
 
    * Client on its own machine
@@ -20,11 +21,17 @@
 
    * Redis on its own machine
 
- Link to foreman wiki
+ Machine type: Amazon t2.micro
+   
+    *1 vCPU
+    *1 GiB Memory
+
+
+ [Link to foreman wiki](https://github.com/N4SJAMK/documentation/wiki/Building-up-testing-environment)
 
 ### Test specification
 
- Link to test repository
+ Test script version
  
  Locust version
 
