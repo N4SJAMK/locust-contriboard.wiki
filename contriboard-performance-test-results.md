@@ -70,6 +70,8 @@ _What happened?_
 
 
 
+## ATTACHMENTS
 
+Export test results from locust management page>download data>Download request statistics CSV... And add as attachment.
 
 
